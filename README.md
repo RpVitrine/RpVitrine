@@ -35,6 +35,7 @@
 🌀 Natureza do Chakra:
   Desenvolvimento de Software
 ```
+
 <br>
 
 ---
@@ -49,7 +50,7 @@
 
 ### 🔥 Natureza do Chakra: Back-End
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,python&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,flask,selenium&theme=dark"/>
 
 ### 🌊 Natureza do Chakra: Bases de Dados
 
@@ -57,7 +58,7 @@
 
 ### ⚡ Equipamento Shinobi
 
-<img src="https://skillicons.dev/icons?i=github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=github,vscode,visualstudio&theme=dark"/>
 
 </div>
 
