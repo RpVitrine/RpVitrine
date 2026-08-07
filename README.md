@@ -53,7 +53,7 @@
 
 ### 🌊 Natureza do Chakra: Bases de Dados
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark"/>
 
 ### ⚡ Equipamento Shinobi
 
