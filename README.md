@@ -12,9 +12,15 @@
 
 ---
 
-<h2 align="center">🍥 𝓟𝓮𝓻𝓯𝓲𝓵 𝓢𝓱𝓲𝓷𝓸𝓫𝓲 🍥</h2>
+<h2 align="center">🍥 Perfil Shinobi 🍥</h2>
 
-<img align="right" width="280" src="https://media1.tenor.com/m/yQTzA3S-UxYAAAAC/naruto-naruto-dance.gif"/>
+<div align="center">
+
+<img src="https://media1.tenor.com/m/yQTzA3S-UxYAAAAC/naruto-naruto-dance.gif" width="280"/>
+
+</div>
+
+<br>
 
 ```yaml
 🥷 Nome:
@@ -28,10 +34,8 @@
 
 🌀 Natureza do Chakra:
   Desenvolvimento de Software
-
 ```
-
-<br clear="right"/>
+<br>
 
 ---
 
