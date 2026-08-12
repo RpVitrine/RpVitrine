@@ -12,7 +12,7 @@
 
 ---
 
-<h2 align="center">🍥 Perfil Shinobi 🍥</h2>
+<h2 align="center">🍥 𝓟𝓮𝓻𝓯𝓲𝓵 𝓢𝓱𝓲𝓷𝓸𝓫𝓲 🍥</h2>
 
 <div align="center">
 
@@ -40,7 +40,7 @@
 
 ---
 
-<h2 align="center">🌀 𝓒𝓱𝓪𝓴𝓻𝓪 𝓣𝓮𝓬𝓷𝓸𝓵ó𝓰𝓲𝓬𝓸 🌀</h2>
+<h2 align="center">🌀 𝓒𝓱𝓪𝓴𝓻𝓪 𝓣𝓮𝓬𝓷𝓸𝓵𝓸́𝓰𝓲𝓬𝓸 🌀</h2>
 
 <div align="center">
 
@@ -64,7 +64,7 @@
 
 ---
 
-<h2 align="center">📜 𝓜𝓲𝓼𝓼õ𝓮𝓼 𝓢𝓱𝓲𝓷𝓸𝓫𝓲 📜</h2>
+<h2 align="center">📜 𝓜𝓲𝓼𝓼𝓸̃𝓮𝓼 𝓢𝓱𝓲𝓷𝓸𝓫𝓲 📜</h2>
 
 <div align="center">
 
