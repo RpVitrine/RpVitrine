@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍃 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓚𝓸𝓷𝓸𝓱𝓪 🍃
+# 🍃 Welcome to Konoha 🍃
 
 <img src="https://media1.tenor.com/m/nhdecwMmRjsAAAAC/naruto-jutsu.gif" width="700"/>
 
@@ -12,7 +12,7 @@
 
 ---
 
-<h2 align="center">🍥 𝓟𝓮𝓻𝓯𝓲𝓵 𝓢𝓱𝓲𝓷𝓸𝓫𝓲 🍥</h2>
+<h2 align="center">🍥 Perfil Shinobi 🍥</h2>
 
 <div align="center">
 
@@ -40,7 +40,7 @@
 
 ---
 
-<h2 align="center">🌀 𝓒𝓱𝓪𝓴𝓻𝓪 𝓣𝓮𝓬𝓷𝓸𝓵𝓸́𝓰𝓲𝓬𝓸 🌀</h2>
+<h2 align="center">🌀 Chakra Tecnológico 🌀</h2>
 
 <div align="center">
 
@@ -64,7 +64,7 @@
 
 ---
 
-<h2 align="center">📜 𝓜𝓲𝓼𝓼𝓸̃𝓮𝓼 𝓢𝓱𝓲𝓷𝓸𝓫𝓲 📜</h2>
+<h2 align="center">📜 Missões Shinobi 📜</h2>
 
 <div align="center">
 
@@ -80,7 +80,7 @@
 
 ---
 
-<h2 align="center">📊 𝓡𝓮𝓰𝓲𝓼𝓽𝓸 𝓭𝓸 𝓝𝓲𝓷𝓳𝓪 📊</h2>
+<h2 align="center">📊 Registo do Ninja 📊</h2>
 
 <div align="center">
 
@@ -90,7 +90,7 @@
 
 <!-- ---
 
-<h2 align="center">🏯 𝓐𝓵𝓭𝓮𝓲𝓪 𝓭𝓪 𝓕𝓸𝓵𝓱𝓪 🏯</h2>
+<h2 align="center">🏯 Aldeia da Folha 🏯</h2>
 
 <div align="center">
 
