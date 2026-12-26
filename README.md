@@ -62,6 +62,8 @@
 
 </div>
 
+<!--
+
 ---
 
 <h2 align="center">📜 Missões Shinobi 📜</h2>
@@ -77,6 +79,8 @@
 🍃 Evoluir como programador
 
 </div>
+
+-->
 
 ---
 
