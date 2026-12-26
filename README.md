@@ -27,7 +27,7 @@
   RpVitrine
 
 🏯 Aldeia:
-  Portugal 🇵🇹
+  Sintra 🇵🇹
 
 ⚔️ Rank:
   Programador Full-Stack
